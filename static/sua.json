@@ -1,0 +1,239 @@
+{
+  "db": "SUA",
+  "titol": "DB-SUA Seguretat d'utilització i accessibilitat",
+  "cte": "RD 732/2019",
+  "revisio": {
+    "data": "2026-12-12",
+    "estat": "pendent de contrast amb el PDF oficial",
+    "nota": "Valors reexpressats a partir del full Excel del Col·legi. Les files marcades com a contrastar tenen dubte sobre el text de l'Excel."
+  },
+  "seccions": [
+    {
+      "id": "SUA1", "titol": "SUA 1 Risc de caigudes", "ambit": "Terres, desnivells, escales, rampes i neteja de vidres",
+      "apartats": [
+        { "id": "1.1", "titol": "Lliscament dels paviments", "ref": "SUA 1, 1",
+          "activat_per": ["int_revestiments","cob_transitable","zc_escales","zc_accessibilitat","est_nova"],
+          "files": [
+            {"id":"1.1a","r":"Interior sec, pendent inferior al 6 %","v":"Classe 1 (15 < Rd ≤ 35)"},
+            {"id":"1.1b","r":"Interior sec, pendent del 6 % o més, o escales","v":"Classe 2 (35 < Rd ≤ 45)","x":"L'Excel escriu >6 %; el CTE parla de pendent igual o superior al 6 %"},
+            {"id":"1.1c","r":"Interior humit (lavabos, cuines, accessos) amb pendent inferior al 6 %","v":"Classe 2"},
+            {"id":"1.1d","r":"Interior humit amb pendent del 6 % o més, o escales","v":"Classe 3 (Rd > 45)"},
+            {"id":"1.1e","r":"Exteriors, piscines i zones de dutxes","v":"Classe 3 (Rd > 45)"}
+          ]},
+        { "id": "1.2", "titol": "Discontinuïtats al paviment", "ref": "SUA 1, 2",
+          "activat_per": ["int_revestiments","cob_transitable","zc_escales","zc_accessibilitat","est_nova"],
+          "files": [
+            {"id":"1.2a","r":"Juntes entre peces","v":"Ressalt màxim 4 mm i sense forats on càpiga una esfera de 15 mm"},
+            {"id":"1.2b","r":"Elements sortints puntuals","v":"Màxim 12 mm d'alçada; si passen de 6 mm, cantell inclinat com a màxim 45° respecte al terra"},
+            {"id":"1.2c","r":"Desnivells inferiors a 5 cm","v":"Pendent màxim del 25 %","t":"Mateixa tolerància en accessos existents: 5 cm i 25 %"},
+            {"id":"1.2d","r":"Escaló aïllat","v":"No s'admet, tret de zones d'ús restringit, accessos a edificis, locals amb ús que ho requereixi i zones on es senyalitzi","x":"Revisar les quatre excepcions al text oficial"},
+            {"id":"1.2e","r":"Zones de pas obligat amb barreres de delimitació","v":"Alçada mínima de 0,80 m"}
+          ]},
+        { "id": "1.3", "titol": "Desnivells i proteccions", "ref": "SUA 1, 3",
+          "activat_per": ["cob_transitable","zc_escales","zc_accessibilitat","fus_finestres","est_nova"],
+          "files": [
+            {"id":"1.3a","r":"Cal barrera de protecció","v":"Quan el desnivell sigui superior a 55 cm"},
+            {"id":"1.3b","r":"Alçada de la barrera","v":"0,90 m si el desnivell és de 6 m o menys; 1,10 m si és superior. En buits d'escala de menys de 40 cm d'amplada, 0,90 m"},
+            {"id":"1.3c","r":"Resistència de la barrera","v":"3 kN/m en zones tipus C5; 1,6 kN/m en C3, C4, E i F; 0,8 kN/m a la resta"},
+            {"id":"1.3d","r":"No escalable","v":"Sense suports entre 30 i 50 cm d'alçada; sense sortints de més de 15 cm entre 50 i 80 cm"},
+            {"id":"1.3e","r":"Obertures","v":"No hi pot passar una esfera de 10 cm de diàmetre"}
+          ]},
+        { "id": "1.4", "titol": "Escales i rampes", "ref": "SUA 1, 4",
+          "activat_per": ["zc_escales","zc_accessibilitat","est_nova"],
+          "files": [
+            {"id":"1.4a","r":"Escala d'ús restringit","v":"Amplada ≥ 0,80 m; contrapetja ≤ 20 cm; petja ≥ 22 cm; barana al costat obert","tip":["unifamiliar"]},
+            {"id":"1.4b","r":"Escala d'ús general: petja","v":"≥ 28 cm"},
+            {"id":"1.4c","r":"Escala d'ús general: contrapetja","v":"Entre 13 i 18,5 cm; fins a 17,5 cm en ús públic sense ascensor alternatiu"},
+            {"id":"1.4d","r":"Relació petja-contrapetja","v":"54 cm ≤ 2C + H ≤ 70 cm"},
+            {"id":"1.4e","r":"Mínim d'esglaons per tram","v":"3 esglaons. Alçada lliure de pas 2,25 m a l'escala i 3,20 m en zones d'ús públic"},
+            {"id":"1.4f","r":"Amplada d'escala","v":"Segons la taula d'evacuació del DB-SI 3","x":"Cal enllaçar amb la fitxa SI"},
+            {"id":"1.4g","r":"Replans","v":"Entre trams, sense portes que hi envaeixin l'espai"},
+            {"id":"1.4h","r":"Passamans","v":"Obligatori si el desnivell supera 55 cm; alçada entre 0,90 i 1,10 m"},
+            {"id":"1.4i","r":"Segon passamà","v":"Entre 0,65 i 0,75 m en escoles infantils i primària","x":"L'Excel no precisa l'abast; contrastar"},
+            {"id":"1.4j","r":"Rampa en itinerari accessible: pendent","v":"Fins a 6 m: 10 %; fins a 9 m: 8 %; altres: 6 %","t":"En rehabilitació s'admet 12 %, 10 %, 8 % i 6 % segons tram"},
+            {"id":"1.4k","r":"Rampa en itinerari accessible: trams i replans","v":"Trams ≤ 9 m; replans de 1,50 m","t":"Replà de 1,20 m en rehabilitació"},
+            {"id":"1.4l","r":"Rampa fora d'itinerari accessible","v":"Pendent ≤ 12 %; trams ≤ 15 m"},
+            {"id":"1.4m","r":"Rampa de circulació de vehicles","v":"Pendent ≤ 16 %"}
+          ]},
+        { "id": "1.5", "titol": "Neteja de vidres exteriors", "ref": "SUA 1, 5",
+          "activat_per": ["fus_finestres","est_nova"],
+          "files": [
+            {"id":"1.5a","r":"Vidres accessibles des de l'interior","v":"Es poden netejar des de dins sense risc de caiguda"},
+            {"id":"1.5b","r":"Vidres a més de 6 m d'alçada","v":"Accessibles per neteja amb sistemes que evitin el risc de caiguda"}
+          ]}
+      ]
+    },
+    {
+      "id": "SUA2", "titol": "SUA 2 Impacte i atrapament", "ambit": "Alçades lliures, vidres, portes",
+      "apartats": [
+        { "id": "2.1.1", "titol": "Impacte amb elements fixos", "ref": "SUA 2, 1.1",
+          "activat_per": ["int_distribucio","int_revestiments","fac_sate","fac_revestiment","zc_escales","est_nova"],
+          "files": [
+            {"id":"2.1.1a","r":"Alçada lliure de pas","v":"≥ 2,20 m en general i ≥ 2,10 m en ús restringit; llindars de portes ≥ 2,00 m"},
+            {"id":"2.1.1b","r":"Elements sortints en façanes i passos","v":"Per sobre de 2,20 m? Si no, sortint màxim 15 cm en zones de circulació"},
+            {"id":"2.1.1c","r":"Elements fixos que no arriben a terra","v":"Restricció d'accés per sota de 2,00 m si volen més de 15 cm"}
+          ]},
+        { "id": "2.1.2", "titol": "Impacte amb elements practicables", "ref": "SUA 2, 1.2",
+          "activat_per": ["int_distribucio","fus_portes_ext","est_nova"],
+          "files": [
+            {"id":"2.1.2a","r":"Portes batents en passadissos estrets","v":"No poden envair el passadís en obrir-se si té menys de 2,50 m d'amplada","x":"Xifra a contrastar"},
+            {"id":"2.1.2b","r":"Portes de vaivé","v":"Parts transparents o translúcides que permetin veure l'altre costat"}
+          ]},
+        { "id": "2.1.3", "titol": "Impacte amb elements fràgils", "ref": "SUA 2, 1.3",
+          "activat_per": ["fus_finestres","fus_portes_ext","int_bany_cuina","int_distribucio","est_nova"],
+          "files": [
+            {"id":"2.1.3a","r":"Superfícies vidrades en zones de risc","v":"Resistència segons taula X(Y)Z en funció del desnivell i de l'ús"},
+            {"id":"2.1.3b","r":"Vidres de portes i laterals fins a 0,90 m del terra","v":"Resistència a l'impacte nivell 3 com a mínim; laminat o armat"},
+            {"id":"2.1.3c","r":"Dutxes i banyeres","v":"Mampares amb vidre de seguretat"}
+          ],
+          "manual_nota":"Taula X(Y)Z a transcriure del CTE oficial" },
+        { "id": "2.1.4", "titol": "Impacte amb elements insuficientment perceptibles", "ref": "SUA 2, 1.4",
+          "activat_per": ["fus_finestres","int_distribucio","est_nova"],
+          "files": [
+            {"id":"2.1.4a","r":"Grans superfícies envidrades","v":"Senyalització horitzontal entre 0,85 i 1,10 m i entre 1,50 i 1,70 m d'alçada"},
+            {"id":"2.1.4b","r":"Portes de vidre sense muntants","v":"Identificació amb elements que les facin perceptibles"}
+          ]},
+        { "id": "2.2", "titol": "Atrapament", "ref": "SUA 2, 2",
+          "activat_per": ["fus_portes_ext","int_distribucio","est_nova"],
+          "files": [
+            {"id":"2.2a","r":"Portes d'accionament manual","v":"Distància de la porta a l'obstacle fix més proper ≥ 20 cm"},
+            {"id":"2.2b","r":"Portes automàtiques","v":"Dispositius de protecció contra atrapament"}
+          ]}
+      ]
+    },
+    {
+      "id": "SUA3", "titol": "SUA 3 Immobilitzament en recintes", "ambit": "Portes de lavabos, dormitoris i recintes tancables",
+      "apartats": [
+        { "id": "3", "titol": "Risc d'immobilització", "ref": "SUA 3",
+          "activat_per": ["fus_portes_ext","int_distribucio","int_bany_cuina","est_nova"],
+          "files": [
+            {"id":"3a","r":"Recintes amb tancament interior","v":"Sistema d'obertura des de l'exterior en cas d'emergència"},
+            {"id":"3b","r":"Força d'obertura de portes de sortida","v":"≤ 140 N"},
+            {"id":"3c","r":"Itinerari accessible","v":"≤ 25 N; en portes resistents al foc ≤ 65 N"}
+          ]}
+      ]
+    },
+    {
+      "id": "SUA4", "titol": "SUA 4 Il·luminació inadequada", "ambit": "Il·luminació normal i d'emergència",
+      "apartats": [
+        { "id": "4.1", "titol": "Il·luminació normal", "ref": "SUA 4, 1",
+          "activat_per": ["ins_iluminacio","zc_escales","zc_aparcament","est_nova"],
+          "files": [
+            {"id":"4.1a","r":"Nivell mínim a zones exteriors","v":"20 lux"},
+            {"id":"4.1b","r":"Nivell mínim a zones interiors","v":"100 lux"},
+            {"id":"4.1c","r":"Nivell mínim a aparcaments interiors","v":"50 lux"},
+            {"id":"4.1d","r":"Factor d'uniformitat mitjana","v":"≥ 40 %"}
+          ]},
+        { "id": "4.2", "titol": "Il·luminació d'emergència", "ref": "SUA 4, 2",
+          "activat_per": ["ins_iluminacio","zc_escales","zc_aparcament","us_canvi","est_nova"],
+          "files": [
+            {"id":"4.2a","r":"Recorreguts d'evacuació, aparcaments, locals de risc especial, serveis higiènics públics, quadres elèctrics","v":"Dotació obligatòria (zones a a h del CTE)"},
+            {"id":"4.2b","r":"Posició","v":"A 2 m com a mínim sobre el terra"},
+            {"id":"4.2c","r":"Temps de resposta","v":"50 % del nivell en 5 s; 100 % en 60 s"},
+            {"id":"4.2d","r":"Autonomia","v":"1 hora"},
+            {"id":"4.2e","r":"Nivells mínims","v":"1 lux a l'eix de recorreguts; 0,5 lux a la banda central; 5 lux als equips de protecció i quadres"},
+            {"id":"4.2f","r":"Uniformitat i qualitat","v":"Relació màxima/mínima ≤ 40:1; Ra ≥ 40"},
+            {"id":"4.2g","r":"Senyals de seguretat","v":"Luminància ≥ 2 cd/m²; contrast 10:1; entre 5:1 i 15:1 segons zona","x":"Contrastar valors amb el CTE"}
+          ]}
+      ]
+    },
+    {
+      "id": "SUA5", "titol": "SUA 5 Alta ocupació", "ambit": "Graderies per a més de 3.000 espectadors drets",
+      "apartats": [
+        { "id": "5", "titol": "Graderies", "ref": "SUA 5", "manual": true, "activat_per": [],
+          "files": [
+            {"id":"5a","r":"Pendent de la gradera","v":"≤ 50 %"},
+            {"id":"5b","r":"Files i cota","v":"Files de 20/10 m com a màxim; cota ≤ 4 m"},
+            {"id":"5c","r":"Barreres","v":"Alçada 1,10 m i resistència 5,0 kN/m; obertures entre 1,10 i 1,40 m"}
+          ]}
+      ]
+    },
+    {
+      "id": "SUA6", "titol": "SUA 6 Ofegament", "ambit": "Piscines, pous i dipòsits",
+      "apartats": [
+        { "id": "6", "titol": "Piscines i pous", "ref": "SUA 6", "manual": true, "activat_per": [],
+          "files": [
+            {"id":"6a","r":"Barrera d'accés a piscina","v":"Alçada 1,20 m i resistència 0,5 kN/m"},
+            {"id":"6b","r":"Profunditat","v":"Piscines infantils ≤ 50 cm; resta ≤ 3 m en general"},
+            {"id":"6c","r":"Pendents del fons","v":"6 % fins a 1,40 m; 10 % entre 1,40 i 3 m; 35 % a partir d'allà","x":"Contrastar tram a tram"},
+            {"id":"6d","r":"Paviment de vora","v":"Classe 3 d'adherència; vora ≥ 1,20 m d'amplada"},
+            {"id":"6e","r":"Escales de la piscina","v":"Separades com a màxim 15 m"},
+            {"id":"6f","r":"Pous i dipòsits oberts","v":"Tapa que impedeixi la caiguda"}
+          ]}
+      ]
+    },
+    {
+      "id": "SUA7", "titol": "SUA 7 Vehicles en moviment", "ambit": "Aparcaments i zones de circulació",
+      "apartats": [
+        { "id": "7", "titol": "Aparcament i circulació", "ref": "SUA 7",
+          "activat_per": ["zc_aparcament"],
+          "files": [
+            {"id":"7a","r":"Espai d'espera a l'accés","v":"4,5 m de fondària amb pendent ≤ 5 %"},
+            {"id":"7b","r":"Pas de vianants","v":"Amplada ≥ 80 cm i diferenciat"},
+            {"id":"7c","r":"Aparcaments de més de 200 vehicles o 5.000 m²","v":"Pas de vianants protegit i senyalitzat"},
+            {"id":"7d","r":"Velocitat màxima","v":"20 km/h, senyalitzada"}
+          ]}
+      ]
+    },
+    {
+      "id": "SUA8", "titol": "SUA 8 Acció del llamp", "ambit": "Necessitat d'instal·lar protecció",
+      "apartats": [
+        { "id": "8", "titol": "Càlcul del risc", "ref": "SUA 8",
+          "activat_per": ["est_nova","ins_fotovoltaic"],
+          "calculadora": "llamp",
+          "files": [
+            {"id":"8a","r":"Fórmula d'esdeveniments esperats","v":"Ne = Ng · Ae · C1 · 10⁻⁶"},
+            {"id":"8b","r":"Fórmula de risc admissible","v":"Na = 5,5 / (C2 · C3 · C4 · C5) · 10⁻³","x":"L'Excel del Col·legi aplica 10⁻² a docSUA8 (cel·la BO5): contrastar amb el PDF oficial"},
+            {"id":"8c","r":"Cal protecció","v":"Si Ne > Na"},
+            {"id":"8d","r":"Eficiència E","v":"E = 1 − Na/Ne"},
+            {"id":"8e","r":"Nivell de protecció","v":"E ≥ 0,98 → nivell 1; 0,95–0,98 → 2; 0,80–0,95 → 3; 0–0,80 → 4"},
+            {"id":"8f","r":"Edificis de més de 43 m o amb substàncies tòxiques, radioactives, inflamables o explosives","v":"E ≥ 0,98 sempre"}
+          ]}
+      ]
+    },
+    {
+      "id": "SUA9", "titol": "SUA 9 Accessibilitat", "ambit": "Itinerari accessible, places, serveis i senyalització",
+      "apartats": [
+        { "id": "9.1", "titol": "Condicions d'accessibilitat", "ref": "SUA 9, 1",
+          "activat_per": ["zc_accessibilitat","us_canvi","est_nova","zc_escales","zc_aparcament","int_bany_cuina","int_distribucio"],
+          "files": [
+            {"id":"9.1a","r":"Accés des de l'exterior","v":"Itinerari accessible fins a l'entrada"},
+            {"id":"9.1b","r":"Entre plantes","v":"Ascensor o rampa accessible si l'edifici té més de 2 plantes o més de 12 habitatges"},
+            {"id":"9.1c","r":"Altres usos","v":"Itinerari accessible entre plantes si hi ha més de 2 plantes, més de 200 m² útils fora de l'entrada o zones públiques de més de 100 m²"},
+            {"id":"9.1d","r":"Cabina d'ascensor en habitatge","v":"1,00 × 1,25 m amb una porta o dues enfrontades; 1,40 × 1,40 m amb portes en angle","tip":["plurifamiliar"]},
+            {"id":"9.1e","r":"Cabina d'ascensor en altres usos","v":"1,10 × 1,40 m o 1,40 × 1,40 m","tip":["terciari"]}
+          ]},
+        { "id": "9.2", "titol": "Itinerari accessible", "ref": "SUA 9, annex A",
+          "activat_per": ["zc_accessibilitat","us_canvi","est_nova","zc_escales","int_distribucio"],
+          "files": [
+            {"id":"9.2a","r":"Espai de gir","v":"Diàmetre 1,50 m lliure d'obstacles"},
+            {"id":"9.2b","r":"Passadissos","v":"Amplada ≥ 1,20 m (1,10 m en zones comunes d'habitatge)"},
+            {"id":"9.2c","r":"Estrenyiments","v":"≥ 1,00 m i longitud ≤ 0,50 m"},
+            {"id":"9.2d","r":"Portes","v":"Amplada lliure ≥ 0,80 m (0,78 m a la rehabilitació, si és el cas)","x":"Verificar a quin cas s'aplica el 0,78"},
+            {"id":"9.2e","r":"Mecanismes","v":"Entre 0,80 i 1,20 m d'alçada; espai de 1,20 m al davant"},
+            {"id":"9.2f","r":"Pendent de l'itinerari","v":"≤ 4 % en sentit longitudinal; ≤ 2 % en transversal"}
+          ]},
+        { "id": "9.3", "titol": "Aparcament accessible", "ref": "SUA 9, 1.2.3",
+          "activat_per": ["zc_aparcament"],
+          "files": [
+            {"id":"9.3a","r":"Nombre de places accessibles","v":"1 per habitatge accessible; 1 cada 33 en comercial i pública concurrència; 1 cada 50 fins a 200 més 1 cada 100 en altres usos","x":"Verificar la taula per ús"},
+            {"id":"9.3b","r":"Espai lateral","v":"≥ 1,20 m en bateria; espai posterior ≥ 3,00 m en línia"}
+          ]},
+        { "id": "9.4", "titol": "Places reservades i serveis higiènics", "ref": "SUA 9, 1.2.4 i 1.2.6",
+          "activat_per": ["zc_accessibilitat","us_canvi","est_nova"],
+          "files": [
+            {"id":"9.4a","r":"Places reservades en sales","v":"1 cada 100; 1 cada 50 amb bucle per a dèficit auditiu"},
+            {"id":"9.4b","r":"Serveis higiènics","v":"Un d'accessible per cada 10 inodors o fracció"},
+            {"id":"9.4c","r":"Lavabo accessible","v":"Espai de gir de 1,50 m; transferència lateral; dimensions de l'annex A"}
+          ]},
+        { "id": "9.5", "titol": "Senyalització", "ref": "SUA 9, 2",
+          "activat_per": ["zc_accessibilitat","us_canvi","est_nova"],
+          "files": [
+            {"id":"9.5a","r":"Símbol SIA","v":"En entrades, itineraris, places d'aparcament, serveis higiènics i ascensors accessibles"},
+            {"id":"9.5b","r":"Braille i relleu","v":"Entre 0,80 i 1,20 m d'alçada"},
+            {"id":"9.5c","r":"Bandes de paviment tàctil","v":"Direccional 3 ± 1 mm i d'advertència 5 ± 1 mm, segons UNE 41501:2002","x":"Norma d'enllaç; comprovar la versió vigent"}
+          ]}
+      ]
+    }
+  ]
+}

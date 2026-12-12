@@ -1747,7 +1747,15 @@ function buildResumDB() {
   </div>`;
 }
 
+const FITXA_NOVA = { 'DB-SUA': 'sua', 'DB-HS': 'hs' };
 function openFitxa(dbCode, tip) {
+  // SUA i HS: fitxa nova (static/fitxa.html) filtrada per les actuacions detectades pel buscador
+  if (FITXA_NOVA[dbCode]) {
+    const ids = ((lastAnalysis && lastAnalysis.selectedIds) || []).join(',');
+    const t = tip || (lastAnalysis && lastAnalysis.tipologia) || 'plurifamiliar';
+    window.open('/static/fitxa.html#' + FITXA_NOVA[dbCode] + '&act=' + encodeURIComponent(ids) + '&tip=' + t, '_blank');
+    return;
+  }
   const meta = FITXA_META[dbCode];
   if (!meta) return;
   const tipologia = tip || (lastAnalysis?.tipologia) || 'plurifamiliar';

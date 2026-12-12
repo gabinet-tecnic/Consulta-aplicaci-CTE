@@ -1,0 +1,645 @@
+{
+ "db": "HS",
+ "titol": "DB-HS Salubritat (HS-1, HS-3, HS-5, HS-6)",
+ "cte": "DB-HS consolidat fins al RD 450/2022",
+ "revisio": {
+  "data": "2026-12-12",
+  "estat": "esquema pendent de contrast amb el PDF oficial",
+  "nota": "Font: text consolidat de codigotecnico.org (sense valor legal, segons la mateixa pàgina). Lectura parcial d'algunes taules; les files marcades com a contrastar necessiten el PDF davant. Falten encara HS-2 i HS-4."
+ },
+ "seccions": [
+  {
+   "id": "HS1",
+   "titol": "HS 1 Protecció davant la humitat",
+   "ambit": "Murs i terres en contacte amb el terreny, façanes i cobertes",
+   "apartats": [
+    {
+     "id": "1.1",
+     "titol": "Murs en contacte amb el terreny",
+     "ref": "HS 1, 2.1",
+     "activat_per": [
+      "est_nova",
+      "est_fonaments",
+      "fac_terreny"
+     ],
+     "files": [
+      {
+       "id": "hs1.1a",
+       "r": "Presència d'aigua al terreny",
+       "v": "Alta, mitjana o baixa, segons el nivell freàtic respecte a la cota del mur"
+      },
+      {
+       "id": "hs1.1b",
+       "r": "Grau d'impermeabilitat mínim (taula 2.1)",
+       "v": "Presència alta: 5 / 5 / 4. Mitjana: 3 / 2 / 2. Baixa: 1 / 1 / 1 (segons permeabilitat Ks del terreny: gran, mitjana, baixa)",
+       "x": "Confirmar l'ordre de les columnes de Ks al PDF"
+      },
+      {
+       "id": "hs1.1c",
+       "r": "Solució constructiva",
+       "v": "Condicions de solució segons el grau: impermeabilització, drenatge i mur, tal com indica la taula 2.2"
+      },
+      {
+       "id": "hs1.1d",
+       "r": "Drenatge perimetral",
+       "v": "Tub dins àrid embolicat amb làmina filtrant; recobriment d'àrid ≥ 1,5 × diàmetre en grava de riu o 3 × en àrid triturat"
+      }
+     ]
+    },
+    {
+     "id": "1.2",
+     "titol": "Terres en contacte amb el terreny",
+     "ref": "HS 1, 2.2",
+     "activat_per": [
+      "est_nova",
+      "est_fonaments"
+     ],
+     "files": [
+      {
+       "id": "hs1.2a",
+       "r": "Grau d'impermeabilitat mínim (taula 2.3)",
+       "v": "Presència alta: 5 (Ks > 10⁻⁵ cm/s) o 4 (Ks ≤ 10⁻⁵). Mitjana: 4 o 3. Baixa: 2 o 1"
+      },
+      {
+       "id": "hs1.2b",
+       "r": "Formigó de neteja",
+       "v": "Pendent mínim de l'1 % en la fase d'execució"
+      },
+      {
+       "id": "hs1.2c",
+       "r": "Passos de canonades",
+       "v": "Passatubs flexibles i estancs"
+      },
+      {
+       "id": "hs1.2d",
+       "r": "Cambra de bombament (si n'hi ha)",
+       "v": "Volum segons cabal de la bomba (taula 3.4), de 2,4 m³ amb 0,15 l/s fins a 20 m³ amb 3,1 l/s",
+       "x": "Interpolar només amb la taula oficial"
+      }
+     ]
+    },
+    {
+     "id": "1.3",
+     "titol": "Façanes",
+     "ref": "HS 1, 2.3",
+     "activat_per": [
+      "fac_revestiment",
+      "fac_sate",
+      "fac_aillament_int",
+      "fus_finestres",
+      "fus_portes_ext",
+      "est_nova"
+     ],
+     "files": [
+      {
+       "id": "hs1.3a",
+       "r": "Zona pluviomètrica",
+       "v": "I a V, segons l'annex del DB (mapa d'isohietes)",
+       "x": "HS-1 de la teva fitxa només usa la zona; falta l'alçada i la classe d'entorn"
+      },
+      {
+       "id": "hs1.3b",
+       "r": "Grau d'exposició al vent",
+       "v": "V1, V2 o V3 segons la taula 2.6: alçada de l'edifici, zona eòlica (A, B, C) i classe d'entorn (E0, E1)"
+      },
+      {
+       "id": "hs1.3c",
+       "r": "Grau d'impermeabilitat mínim (taula 2.5)",
+       "v": "V1: 5, 5, 4, 3, 2. V2: 5, 4, 3, 3, 2. V3: 5, 4, 3, 2, 1 (zones pluviomètriques I a V)"
+      },
+      {
+       "id": "hs1.3d",
+       "r": "Condicions de solució",
+       "v": "Segons el grau obtingut: resistència a la filtració del revestiment, barrera, càmera ventilada, aïllant i junts"
+      },
+      {
+       "id": "hs1.3e",
+       "r": "Segellat de junts",
+       "v": "Junts de més de 5 mm amb cordó de fons; poliuretà ≥ 8 mm de fondària i ≤ 25 mm d'amplada"
+      }
+     ]
+    },
+    {
+     "id": "1.4",
+     "titol": "Cobertes",
+     "ref": "HS 1, 2.4",
+     "activat_per": [
+      "est_coberta",
+      "cob_imp",
+      "cob_aillament",
+      "cob_transitable",
+      "est_nova"
+     ],
+     "files": [
+      {
+       "id": "hs1.4a",
+       "r": "Coberta plana: pendent",
+       "v": "1 % a 5 % en general; fins a 15 % amb làmina autoprotegida (taula 2.9)",
+       "x": "Contrastar rangs per tipus de protecció"
+      },
+      {
+       "id": "hs1.4b",
+       "r": "Coberta inclinada: pendent mínim",
+       "v": "De 5 % a 60 % segons el tipus de coberta; per exemple 32 % per a teula corba (taula 2.10)"
+      },
+      {
+       "id": "hs1.4c",
+       "r": "Impermeabilització",
+       "v": "Una sola classe d'impermeabilitat, amb làmines col·locades perpendicularment al pendent i solapaments esglaonats"
+      },
+      {
+       "id": "hs1.4d",
+       "r": "Cambra ventilada de coberta",
+       "v": "Relació entre àrea d'obertures i superfície entre 3 i 30"
+      },
+      {
+       "id": "hs1.4e",
+       "r": "Balcons i terrasses",
+       "v": "Els terres de terrasses i balcons es tracten com a cobertes"
+      }
+     ]
+    },
+    {
+     "id": "1.5",
+     "titol": "Manteniment",
+     "ref": "HS 1, 6",
+     "activat_per": [],
+     "manual": true,
+     "files": [
+      {
+       "id": "hs1.5a",
+       "r": "Revisions periòdiques",
+       "v": "Desguassos, bombes i terres: cada any. Revestiments: cada 3 anys. Fissures del full principal: cada 5 anys. Ventilació de cambres: neteja cada 10 anys"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "HS3",
+   "titol": "HS 3 Qualitat de l'aire interior",
+   "ambit": "Habitatges i garatges; la resta d'usos segueix el RITE",
+   "apartats": [
+    {
+     "id": "3.1",
+     "titol": "Abast i prestació",
+     "ref": "HS 3, 1 i 2",
+     "activat_per": [
+      "us_canvi",
+      "ins_climatitzacio",
+      "int_distribucio",
+      "int_bany_cuina",
+      "fus_finestres",
+      "est_nova"
+     ],
+     "files": [
+      {
+       "id": "hs3.1a",
+       "r": "Abast",
+       "v": "Interior dels habitatges, magatzems de residus, trasters i aparcaments. En altres usos, només aparcaments i garatges; la resta va pel RITE",
+       "x": "El text no diu explícitament si afecta reformes: preguntar al criteri del col·legi"
+      },
+      {
+       "id": "hs3.1b",
+       "r": "CO₂ en estances",
+       "v": "Mitjana anual < 900 ppm i acumulat anual per sobre de 1.600 ppm < 500.000 ppm·h"
+      },
+      {
+       "id": "hs3.1c",
+       "r": "Estances sense ocupar",
+       "v": "Cabal mínim de 1,5 l/s"
+      },
+      {
+       "id": "hs3.1d",
+       "r": "Cabals mínims per tipologia (taula 2.1)",
+       "v": "Segons nombre de dormitoris; aplicar la taula oficial",
+       "x": "Les xifres no es llegeixen bé al text consolidat: copiar de la taula del PDF"
+      },
+      {
+       "id": "hs3.1e",
+       "r": "Extracció de cuina",
+       "v": "Extracció mecànica independent de ≥ 50 l/s a la zona de cocció"
+      }
+     ]
+    },
+    {
+     "id": "3.2",
+     "titol": "Disseny en habitatges",
+     "ref": "HS 3, 3.1 i 3.2",
+     "activat_per": [
+      "int_distribucio",
+      "int_bany_cuina",
+      "fus_finestres",
+      "us_canvi",
+      "est_nova"
+     ],
+     "files": [
+      {
+       "id": "hs3.2a",
+       "r": "Circulació de l'aire",
+       "v": "De zones seques (dormitoris, sala, menjador) a zones humides (cuina, banys, lavabos), amb obertures d'admissió, extracció i pas"
+      },
+      {
+       "id": "hs3.2b",
+       "r": "Obertures d'admissió",
+       "v": "A més d'1,8 m del terra"
+      },
+      {
+       "id": "hs3.2c",
+       "r": "Obertures d'extracció",
+       "v": "A menys de 200 mm del sostre i a més de 100 mm de les cantonades"
+      },
+      {
+       "id": "hs3.2d",
+       "r": "Obertura exterior practicable",
+       "v": "Cuina, menjador, dormitoris i sala amb finestra o porta; superfície ≥ 1/20 de la superfície de l'estança"
+      }
+     ]
+    },
+    {
+     "id": "3.3",
+     "titol": "Dimensionat",
+     "ref": "HS 3, 4",
+     "activat_per": [
+      "ins_climatitzacio",
+      "int_bany_cuina",
+      "est_nova"
+     ],
+     "files": [
+      {
+       "id": "hs3.3a",
+       "r": "Àrea efectiva mínima d'obertures (cm²)",
+       "v": "Admissió i extracció 4·qv; pas 70 o 8·qvp; mixtes 8·qv (qv en l/s)"
+      },
+      {
+       "id": "hs3.3b",
+       "r": "Conducte mecànic",
+       "v": "Secció ≥ 2,5·qvt (cm²) a zones habitables o 1,5·qvt a coberta"
+      },
+      {
+       "id": "hs3.3c",
+       "r": "Conductes híbrids",
+       "v": "Taules 4.2 a 4.4 segons classe de cabal, nombre de plantes i zona climàtica (W, X, Y, Z)"
+      }
+     ]
+    },
+    {
+     "id": "3.4",
+     "titol": "Aparcaments i garatges",
+     "ref": "HS 3, 3.1.4",
+     "activat_per": [
+      "zc_aparcament",
+      "est_nova"
+     ],
+     "files": [
+      {
+       "id": "hs3.4a",
+       "r": "Cabal de ventilació",
+       "v": "120 l/s per plaça"
+      },
+      {
+       "id": "hs3.4b",
+       "r": "Ventilació natural",
+       "v": "Obertures mixtes a dues façanes oposades; cap punt a més de 25 m"
+      },
+      {
+       "id": "hs3.4c",
+       "r": "Ventilació mecànica",
+       "v": "Una obertura d'admissió i una d'extracció per cada 100 m²; detecció de CO a 50 ppm (amb personal) o 100 ppm (sense)"
+      }
+     ]
+    },
+    {
+     "id": "3.5",
+     "titol": "Magatzems de residus i trasters",
+     "ref": "HS 3, 3.1.2",
+     "activat_per": [
+      "zc_escales",
+      "est_nova"
+     ],
+     "files": [
+      {
+       "id": "hs3.5a",
+       "r": "Cabal magatzem de residus",
+       "v": "10 l/s"
+      },
+      {
+       "id": "hs3.5b",
+       "r": "Trasters",
+       "v": "0,7 l/s per m²"
+      },
+      {
+       "id": "hs3.5c",
+       "r": "Ventilació natural de magatzem de residus",
+       "v": "Obertures a dos costats oposats; cap punt a més de 15 m; admissió i extracció separades ≥ 1,5 m en vertical"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "HS5",
+   "titol": "HS 5 Evacuació d'aigües",
+   "ambit": "Aigües residuals i pluvials",
+   "apartats": [
+    {
+     "id": "5.1",
+     "titol": "Abast",
+     "ref": "HS 5, 1.1",
+     "activat_per": [
+      "ins_evacuacio",
+      "int_bany_cuina",
+      "est_nova"
+     ],
+     "files": [
+      {
+       "id": "hs5.1a",
+       "r": "Ampliacions, modificacions i reformes",
+       "v": "Entren a l'abast quan augmenta el nombre o la capacitat dels aparells existents"
+      }
+     ]
+    },
+    {
+     "id": "5.2",
+     "titol": "Tancaments hidràulics i ventilació",
+     "ref": "HS 5, 3.3.1",
+     "activat_per": [
+      "ins_evacuacio",
+      "int_bany_cuina",
+      "est_nova"
+     ],
+     "files": [
+      {
+       "id": "hs5.2a",
+       "r": "Alçada del tancament hidràulic",
+       "v": "≥ 50 mm en ús continu; ≥ 70 mm en ús discontinu; màxim 100 mm"
+      },
+      {
+       "id": "hs5.2b",
+       "r": "Posició respecte a la vàlvula de desguàs",
+       "v": "Corona del sifó a no més de 60 cm per sota de la vàlvula"
+      },
+      {
+       "id": "hs5.2c",
+       "r": "Prova",
+       "v": "Cap sifó amb menys de 25 mm d'aigua durant les proves"
+      },
+      {
+       "id": "hs5.2d",
+       "r": "Ventilació terciària",
+       "v": "Necessària si els ramals superen 5 m o l'alçada de l'edifici ho exigeix"
+      }
+     ]
+    },
+    {
+     "id": "5.3",
+     "titol": "Disseny de la xarxa",
+     "ref": "HS 5, 3 i 4",
+     "activat_per": [
+      "ins_evacuacio",
+      "int_bany_cuina",
+      "est_nova"
+     ],
+     "files": [
+      {
+       "id": "hs5.3a",
+       "r": "Pendent dels col·lectors",
+       "v": "Penjats ≥ 1 %; enterrats ≥ 2 %"
+      },
+      {
+       "id": "hs5.3b",
+       "r": "Pendent dels ramals d'aparells",
+       "v": "Lavabos, aigüeres i bidets: 2,5 a 5 %. Banyeres i dutxes: ≤ 10 %. Ampolla sifònica: 2 a 4 % i ≤ 2,50 m"
+      },
+      {
+       "id": "hs5.3c",
+       "r": "Longitud de ramals fins a la baixant",
+       "v": "Ampolla sifònica ≤ 2,00 m; sifons individuals de lavabo, aigüera i bidet ≤ 4,00 m; maneguet del WC ≤ 1,00 m"
+      },
+      {
+       "id": "hs5.3d",
+       "r": "Diàmetres mínims (taula 4.1, privat / públic)",
+       "v": "Lavabo 32/40 mm; bidet 32/40; dutxa 40/50; banyera 40/50; WC amb cisterna 100; aigüera de cuina 40/50"
+      },
+      {
+       "id": "hs5.3e",
+       "r": "Unitats de desguàs (UD, privat / públic)",
+       "v": "Lavabo 1/2; bidet 2/3; dutxa 2/3; banyera 3/4; WC cisterna 4/5; WC fluxor 8/10; aigüera 3/6"
+      },
+      {
+       "id": "hs5.3f",
+       "r": "Connexió ramal-baixant",
+       "v": "Angle ≥ 45° respecte a la vertical"
+      },
+      {
+       "id": "hs5.3g",
+       "r": "Canals",
+       "v": "Pendent mínim 0,5 % (0,16 % en canals de plàstic)"
+      }
+     ]
+    },
+    {
+     "id": "5.4",
+     "titol": "Arquetes i registres",
+     "ref": "HS 5, 4.3",
+     "activat_per": [
+      "ins_evacuacio",
+      "est_nova",
+      "zc_aparcament"
+     ],
+     "files": [
+      {
+       "id": "hs5.4a",
+       "r": "Distància entre registres en col·lectors",
+       "v": "No més de 15 m"
+      },
+      {
+       "id": "hs5.4b",
+       "r": "Mides d'arqueta segons diàmetre de sortida (taula 4.13)",
+       "v": "100 mm: 40×40 cm; 150: 50×50; 200: 60×60; 250: 60×70; 300: 70×70; 350: 70×80; 400: 80×80; 450: 80×90; 500: 90×90"
+      },
+      {
+       "id": "hs5.4c",
+       "r": "Arqueta al peu de baixant",
+       "v": "No pot ser sifònica"
+      },
+      {
+       "id": "hs5.4d",
+       "r": "Entrades per arqueta",
+       "v": "Un col·lector per cara; de pas, fins a tres; pou de ressalt si el desnivell supera 1 m"
+      },
+      {
+       "id": "hs5.4e",
+       "r": "Vàlvula antiretorn de seguretat",
+       "v": "Quan la xarxa exterior pugui sobrecarregar-se, sobretot en xarxes unitàries; accessible per revisar"
+      }
+     ]
+    },
+    {
+     "id": "5.5",
+     "titol": "Aigües pluvials",
+     "ref": "HS 5, 4.2",
+     "activat_per": [
+      "cob_imp",
+      "cob_transitable",
+      "est_coberta",
+      "est_nova"
+     ],
+     "files": [
+      {
+       "id": "hs5.5a",
+       "r": "Intensitat pluviomètrica",
+       "v": "Segons zona i isohieta de l'apèndix B del DB"
+      },
+      {
+       "id": "hs5.5b",
+       "r": "Dimensionat de canals, baixants i col·lectors",
+       "v": "Taules de l'apartat 4.2 en funció de la superfície de coberta projectada i la intensitat",
+       "x": "Transcriure les taules oficials"
+      }
+     ]
+    },
+    {
+     "id": "5.6",
+     "titol": "Proves de recepció",
+     "ref": "HS 5, 5.6",
+     "activat_per": [
+      "ins_evacuacio",
+      "est_nova"
+     ],
+     "files": [
+      {
+       "id": "hs5.6a",
+       "r": "Prova d'aigua",
+       "v": "0,3 a 1 bar; parcial 0,3 a 0,6 bar durant 10 min"
+      },
+      {
+       "id": "hs5.6b",
+       "r": "Prova d'aire",
+       "v": "0,5 a 1 bar mantinguts 3 minuts"
+      },
+      {
+       "id": "hs5.6c",
+       "r": "Prova de fum",
+       "v": "250 Pa, amb marge de ±250 Pa"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "HS6",
+   "titol": "HS 6 Protecció davant l'exposició al radó",
+   "ambit": "Municipis de zona I i II (apèndix B)",
+   "apartats": [
+    {
+     "id": "6.1",
+     "titol": "Abast",
+     "ref": "HS 6, 1",
+     "activat_per": [
+      "est_nova",
+      "est_fonaments",
+      "us_canvi",
+      "fac_terreny"
+     ],
+     "files": [
+      {
+       "id": "hs6.1a",
+       "r": "Edificis nous",
+       "v": "Aplica a tots, i als existents dels municipis de l'apèndix B"
+      },
+      {
+       "id": "hs6.1b",
+       "r": "Ampliació",
+       "v": "Només la part nova"
+      },
+      {
+       "id": "hs6.1c",
+       "r": "Canvi d'ús",
+       "v": "Tot l'edifici si és característic; la zona afectada si és parcial"
+      },
+      {
+       "id": "hs6.1d",
+       "r": "Reforma",
+       "v": "La zona afectada, quan la intervenció augmenta la protecció o altera la protecció original"
+      },
+      {
+       "id": "hs6.1e",
+       "r": "Exclusions",
+       "v": "Recintes no habitables i recintes habitables separats del terreny per espais oberts ventilats com l'exterior"
+      },
+      {
+       "id": "hs6.1f",
+       "r": "Municipi del projecte",
+       "v": "Comprovar a l'apèndix B si és zona I o zona II",
+       "x": "Cal consultar la llista de municipis del PDF"
+      }
+     ]
+    },
+    {
+     "id": "6.2",
+     "titol": "Zona, solució exigida i barrera",
+     "ref": "HS 6, 2 i 3",
+     "activat_per": [
+      "est_nova",
+      "est_fonaments",
+      "us_canvi",
+      "fac_terreny"
+     ],
+     "files": [
+      {
+       "id": "hs6.2a",
+       "r": "Nivell de referència",
+       "v": "300 Bq/m³ de concentració mitjana anual en recintes habitables"
+      },
+      {
+       "id": "hs6.2b",
+       "r": "Zona I",
+       "v": "Barrera entre terreny i recintes habitables, o cambra d'aire ventilada i segellada"
+      },
+      {
+       "id": "hs6.2c",
+       "r": "Zona II",
+       "v": "Barrera més espai de contenció ventilat o sistema de despressurització del terreny"
+      },
+      {
+       "id": "hs6.2f",
+       "r": "Existents: mesures anuals",
+       "v": "Entre 1 i 2 vegades el nivell de referència: solucions de zona I. Per sobre de 2 vegades: zona II"
+      }
+     ],
+     "calculadora": "radon"
+    },
+    {
+     "id": "6.3",
+     "titol": "Mesura del radó",
+     "ref": "HS 6, apèndix C",
+     "activat_per": [],
+     "manual": true,
+     "files": [
+      {
+       "id": "hs6.3a",
+       "r": "Zones de mostreig",
+       "v": "Una per cada 200 m² útils i una per planta"
+      },
+      {
+       "id": "hs6.3b",
+       "r": "Detectors",
+       "v": "Almenys un per zona; col·locats entre 50 i 180 cm del terra, a més de 30 cm de parets i portes"
+      },
+      {
+       "id": "hs6.3c",
+       "r": "Exposició",
+       "v": "Mínim dos mesos, preferentment en època de calefacció a les zones climàtiques C, D i E"
+      },
+      {
+       "id": "hs6.3d",
+       "r": "Factor de correcció",
+       "v": "× 1,4 per a edifici desocupat no tancable, o ocupat a C, D, E amb exposició que no coincideixi dues terceres parts amb la calefacció"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

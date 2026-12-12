@@ -1,0 +1,176 @@
+[
+ {
+  "id": "est_estructura",
+  "cat": "Estructura i fonaments",
+  "label": "Modificació d'elements estructurals",
+  "desc": "Pilars, murs portants, bigues, forjats, lloses"
+ },
+ {
+  "id": "est_fonaments",
+  "cat": "Estructura i fonaments",
+  "label": "Actuació en fonaments",
+  "desc": "Nous fonaments, reforç, micropilots, murs de contenció"
+ },
+ {
+  "id": "est_coberta",
+  "cat": "Estructura i fonaments",
+  "label": "Estructura de coberta",
+  "desc": "Biguetes, corretges, encavallades, llosa coberta"
+ },
+ {
+  "id": "est_nova",
+  "cat": "Estructura i fonaments",
+  "label": "Obra nova o ampliació",
+  "desc": "Garatge, traster, porxo nou o ampliació de l'edifici"
+ },
+ {
+  "id": "cob_imp",
+  "cat": "Coberta",
+  "label": "Impermeabilització i acabat de coberta",
+  "desc": "Làmines, teules, planxes — sense tocar estructura"
+ },
+ {
+  "id": "cob_aillament",
+  "cat": "Coberta",
+  "label": "Addició / substitució aïllament de coberta",
+  "desc": "Aïllament tèrmic sobre o sota coberta"
+ },
+ {
+  "id": "cob_transitable",
+  "cat": "Coberta",
+  "label": "Coberta transitable, terrassa o balcó",
+  "desc": "Nova coberta transitable o reforma de terrassa/balcó"
+ },
+ {
+  "id": "fac_revestiment",
+  "cat": "Façana i tancaments exteriors",
+  "label": "Revestiment exterior de façana",
+  "desc": "Arrebossat, aplacat, pintura — sense aïllament ni estructura"
+ },
+ {
+  "id": "fac_sate",
+  "cat": "Façana i tancaments exteriors",
+  "label": "Aïllament tèrmic exterior (SATE)",
+  "desc": "Sistema d'aïllament compòsit per l'exterior"
+ },
+ {
+  "id": "fac_aillament_int",
+  "cat": "Façana i tancaments exteriors",
+  "label": "Aïllament tèrmic façana per l'interior",
+  "desc": "Trasdossat autoportant o fixat a la fulla interior"
+ },
+ {
+  "id": "fac_terreny",
+  "cat": "Façana i tancaments exteriors",
+  "label": "Murs o sòls en contacte amb el terreny",
+  "desc": "Soterrani, murs de contenció, solera en contacte amb terra"
+ },
+ {
+  "id": "fus_finestres",
+  "cat": "Fusteries exteriors",
+  "label": "Substitució de finestres (marcs i/o vidres)",
+  "desc": "Canvi de finestres, balconeres o lluernes exteriors"
+ },
+ {
+  "id": "fus_portes_ext",
+  "cat": "Fusteries exteriors",
+  "label": "Substitució de portes exteriors",
+  "desc": "Portes d'accés edifici, portes de garatge, portes balconeres"
+ },
+ {
+  "id": "int_distribucio",
+  "cat": "Interior — Distribució",
+  "label": "Modificació de distribució interior",
+  "desc": "Enderroc o construcció d'envans, nova distribució de l'espai"
+ },
+ {
+  "id": "int_bany_cuina",
+  "cat": "Interior — Distribució",
+  "label": "Reforma de bany, cuina o sanitaris",
+  "desc": "Canvi d'aparells, mobles, alicatats, instal·lació sanitària"
+ },
+ {
+  "id": "int_revestiments",
+  "cat": "Interior — Distribució",
+  "label": "Canvi de paviments i revestiments interiors",
+  "desc": "Nous sòls, alicatats, falsos sostres"
+ },
+ {
+  "id": "ins_fontaneria",
+  "cat": "Instal·lacions",
+  "label": "Modificació / ampliació instal·lació fontaneria",
+  "desc": "Nova instal·lació d'AFS/ACS o ampliació d'aparells receptors"
+ },
+ {
+  "id": "ins_evacuacio",
+  "cat": "Instal·lacions",
+  "label": "Modificació / ampliació evacuació d'aigues",
+  "desc": "Nous baixants, col·lectors, arquetes, ampliació de la xarxa"
+ },
+ {
+  "id": "ins_climatitzacio",
+  "cat": "Instal·lacions",
+  "label": "Nova / modificació instal·lació tèrmica (RITE)",
+  "desc": "Caldera, bomba de calor, splits, fancoils, radiadors"
+ },
+ {
+  "id": "ins_iluminacio",
+  "cat": "Instal·lacions",
+  "label": "Modificació instal·lació d'il·luminació",
+  "desc": "Nou sistema en zones comunes o habitatge"
+ },
+ {
+  "id": "ins_solar_acs",
+  "cat": "Instal·lacions",
+  "label": "Instal·lació solar tèrmica (captadors ACS)",
+  "desc": "Captadors solars sobre coberta per a producció d'ACS"
+ },
+ {
+  "id": "ins_fotovoltaic",
+  "cat": "Instal·lacions",
+  "label": "Instal·lació fotovoltaica",
+  "desc": "Panells solars per a autoconsum o injecció a xarxa"
+ },
+ {
+  "id": "ins_ev",
+  "cat": "Instal·lacions",
+  "label": "Infraestructura recàrrega vehicles elèctrics",
+  "desc": "Punts de recàrrega VE en aparcament"
+ },
+ {
+  "id": "ins_incendis",
+  "cat": "Instal·lacions",
+  "label": "Instal·lació protecció contra incendis (PCI)",
+  "desc": "Detectors, extintors, BIE, ruixadors, senyalització, alarma"
+ },
+ {
+  "id": "us_canvi",
+  "cat": "Canvi d'ús i ocupació",
+  "label": "Canvi d'ús total o parcial",
+  "desc": "Modificació de l'ús principal: residencial, comercial, oficines…"
+ },
+ {
+  "id": "us_ocupacio",
+  "cat": "Canvi d'ús i ocupació",
+  "label": "Divisió o unió d'habitatges",
+  "desc": "Canvi del nombre d'habitatges (divisió, unió, segregació)"
+ },
+ {
+  "id": "zc_escales",
+  "cat": "Zones comunes",
+  "label": "Reforma d'escales o circulació comunes",
+  "desc": "Escales, passadissos, vestíbuls, zones comunes"
+ },
+ {
+  "id": "zc_accessibilitat",
+  "cat": "Zones comunes",
+  "label": "Millora d'accessibilitat / ascensor",
+  "desc": "Nou ascensor, rampes, adequació PMR"
+ },
+ {
+  "id": "zc_aparcament",
+  "cat": "Zones comunes",
+  "label": "Reforma o nou aparcament col·lectiu",
+  "desc": "Aparcament d'ús col·lectiu"
+ }
+]
